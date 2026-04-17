@@ -1,0 +1,71 @@
+{
+  "name": "easy-folders",
+  "displayName": "Easy Folders",
+  "description": "Easy instant access to directories",
+  "version": "0.0.1",
+  "publisher": "sparkxlol",
+  "engines": {
+    "vscode": "^1.116.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onView: easy-folders-view",
+    "onCommand: extension.addFolder"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "extension.addFolder",
+        "title": "Add Folder"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "easy-folders",
+          "title": "Easy Folders",
+          "icon": "resources/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "easy-folders": [
+        {
+          "id": "easy-folders-view",
+          "name": "Easy Folders",
+          "icon": "resources/icon.svg"
+        }
+      ]
+    },
+    "menus": {
+      "view/title": [
+        {
+          "command": "extension.addFolder",
+          "when": "view == easy-folders-view",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^22.19.17",
+    "@types/vscode": "^1.116.0",
+    "@vscode/test-cli": "^0.0.11",
+    "@vscode/test-electron": "^2.5.2",
+    "eslint": "^9.39.3",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.56.1"
+  }
+}

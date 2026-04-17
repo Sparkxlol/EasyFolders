@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="1000px" height="1000px" viewBox="0 0 64 64"
+xmlns="http://www.w3.org/2000/svg"
+fill="none"
+stroke="#888888"
+stroke-width="3"
+stroke-linejoin="round"
+stroke-linecap="round">
+  <polygon points="28 20 24 12 8 12 8 20 8 52 56 52 56 20 28 20"/>
+</svg>
